@@ -6,6 +6,22 @@ A simple bot written in Python 3 (https://www.python.org/) that uses the PRAW mo
 
 This bot is open sourced and will be licensed under GPL v2. Feel free to fork and tweak to your heart's content as long as you abide by the licensing rules.
 
+### Project Goals
+
+This project should:
+
+* Successfully reply to comments and posts on Reddit, when properly configured, with replies specified by the end user.
+
+* Work in a Linux-based command-line environment.
+
+* Be user-friendly to users that are not afraid of working with configuration files.
+
+* Not require modification to source files.
+
+* Be able to be run by both human users and automation.
+
+### Links
+
 * [[Use]]
 
 * [[Configuration]]
