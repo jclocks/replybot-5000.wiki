@@ -16,7 +16,7 @@ This project should:
 
 * Be user-friendly to users that are not afraid of working with configuration files.
 
-* Not require modification to source files.
+* Not require modification to source files to achieve project goals.
 
 * Be able to be run by both human users and automation.
 
